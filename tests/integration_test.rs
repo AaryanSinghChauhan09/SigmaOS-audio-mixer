@@ -1,4 +1,4 @@
-// Integration test for SigmaOS-sigmaos-audio
+// Integration test for SigmaOS-audio
 // Verifies the crate builds and links as a dependency.
 #![allow(unused_imports)]
 

@@ -1,4 +1,4 @@
-# SigmaOS-omarchy-audio
+# SigmaOS-audio-mixer
 
 Audio manager for SigmaOS SigmaOS-native component
 

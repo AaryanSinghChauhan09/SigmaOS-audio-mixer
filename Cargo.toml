@@ -1,9 +1,9 @@
 [package]
-name = "SigmaOS-sigmaos-audio"
+name = "SigmaOS-audio-mixer"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS sigmaos-audio component"
+description = "SigmaOS audio-mixer component"
 
 [lib]
 name = "sigmaos_audio"

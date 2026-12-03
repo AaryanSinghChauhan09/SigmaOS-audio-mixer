@@ -1,50 +1,50 @@
-# SigmaOS-SigmaOS-omarchy-audio Component Wiki
+# SigmaOS-SigmaOS-audio-mixer Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-omarchy-audio provides Audio device and mixer manager for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-SigmaOS-audio-mixer provides Audio device and mixer manager for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
 - Single Responsibility
-- SigmaOS-omarchy-audio Abstraction
-- Fail-Fast on SigmaOS-omarchy-audio Initialization Errors
-- Deterministic SigmaOS-omarchy-audio Setup
-- Clear Abstraction Over SigmaOS-omarchy-audio APIs
-- Composition over Inheritance for SigmaOS-omarchy-audio extensions
+- SigmaOS-audio-mixer Abstraction
+- Fail-Fast on SigmaOS-audio-mixer Initialization Errors
+- Deterministic SigmaOS-audio-mixer Setup
+- Clear Abstraction Over SigmaOS-audio-mixer APIs
+- Composition over Inheritance for SigmaOS-audio-mixer extensions
 
 ## Architecture
-SigmaOS-SigmaOS-omarchy-audio follows a SigmaOS-omarchy-audio pattern:
-- **SigmaOS-omarchy-audio Core**: Provides SigmaOS-omarchy-audio support, SigmaOS-omarchy-audio management, and SigmaOS-omarchy-audio tracking
-- **Management**: Supports SigmaOS-omarchy-audio management, SigmaOS-omarchy-audio configuration, and SigmaOS-omarchy-audio lifecycle
-- **Tracking**: Supports SigmaOS-omarchy-audio status, SigmaOS-omarchy-audio tracking, and SigmaOS-omarchy-audio lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-omarchy-audio configurations or unsupported SigmaOS-omarchy-audio types
+SigmaOS-SigmaOS-audio-mixer follows a SigmaOS-audio-mixer pattern:
+- **SigmaOS-audio-mixer Core**: Provides SigmaOS-audio-mixer support, SigmaOS-audio-mixer management, and SigmaOS-audio-mixer tracking
+- **Management**: Supports SigmaOS-audio-mixer management, SigmaOS-audio-mixer configuration, and SigmaOS-audio-mixer lifecycle
+- **Tracking**: Supports SigmaOS-audio-mixer status, SigmaOS-audio-mixer tracking, and SigmaOS-audio-mixer lifecycle
+- **Error Handling**: Fail-fast on invalid SigmaOS-audio-mixer configurations or unsupported SigmaOS-audio-mixer types
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-omarchy-audio by given configuration
--  - Register a SigmaOS-omarchy-audio by given name
--  - Get SigmaOS-omarchy-audio status and SigmaOS-omarchy-audio availability
--  - Track SigmaOS-omarchy-audio management and SigmaOS-omarchy-audio tracking
-- Error types for SigmaOS-omarchy-audio failure scenarios or unsupported SigmaOS-omarchy-audio types
+-  - Manage a SigmaOS-audio-mixer by given configuration
+-  - Register a SigmaOS-audio-mixer by given name
+-  - Get SigmaOS-audio-mixer status and SigmaOS-audio-mixer availability
+-  - Track SigmaOS-audio-mixer management and SigmaOS-audio-mixer tracking
+- Error types for SigmaOS-audio-mixer failure scenarios or unsupported SigmaOS-audio-mixer types
 
 ## Test Structure (Arrange-Act-ASSERT)
 All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-omarchy-audio configuration
-2. **Act**: Execute the code under test (SigmaOS-omarchy-audio init, SigmaOS-omarchy-audio management)
-3. **Assert**: Verify the expected SigmaOS-omarchy-audio results
+1. **Arrange**: Set up test environment with specific SigmaOS-audio-mixer configuration
+2. **Act**: Execute the code under test (SigmaOS-audio-mixer init, SigmaOS-audio-mixer management)
+3. **Assert**: Verify the expected SigmaOS-audio-mixer results
 
 Example:
 
 
 ## Development
 - Follows Rust best practices with 
-- SigmaOS-omarchy-audio initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-omarchy-audio failure scenarios
-- Unit tests provided for SigmaOS-omarchy-audio management and configuration
-- Integration tests for full SigmaOS-omarchy-audio system with actual SigmaOS-omarchy-audio integration
+- SigmaOS-audio-mixer initialization is best-effort; gracefully degrades on unsupported configurations
+- Comprehensive error types for all SigmaOS-audio-mixer failure scenarios
+- Unit tests provided for SigmaOS-audio-mixer management and configuration
+- Integration tests for full SigmaOS-audio-mixer system with actual SigmaOS-audio-mixer integration
 
 ## TODO
-- Add support for additional SigmaOS-omarchy-audio types
-- Expand SigmaOS-omarchy-audio capabilities (SigmaOS-omarchy-audio features, SigmaOS-omarchy-audio configurations, SigmaOS-omarchy-audio tracking)
-- Add lifecycle features (SigmaOS-omarchy-audio tracking, SigmaOS-omarchy-audio lifecycle, SigmaOS-omarchy-audio propagation)
-- Create integration tests with actual SigmaOS-omarchy-audio systems and SigmaOS-omarchy-audio integration
-- Implement SigmaOS-omarchy-audio persistence and SigmaOS-omarchy-audio state management
+- Add support for additional SigmaOS-audio-mixer types
+- Expand SigmaOS-audio-mixer capabilities (SigmaOS-audio-mixer features, SigmaOS-audio-mixer configurations, SigmaOS-audio-mixer tracking)
+- Add lifecycle features (SigmaOS-audio-mixer tracking, SigmaOS-audio-mixer lifecycle, SigmaOS-audio-mixer propagation)
+- Create integration tests with actual SigmaOS-audio-mixer systems and SigmaOS-audio-mixer integration
+- Implement SigmaOS-audio-mixer persistence and SigmaOS-audio-mixer state management
