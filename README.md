@@ -1,6 +1,6 @@
 # SigmaOS-omarchy-audio
 
-Audio manager for SigmaOS inspired by Omarchy Linux
+Audio manager for SigmaOS SigmaOS-native component
 
 - **Category:** Utilities
 - **Engine:** audio_manager

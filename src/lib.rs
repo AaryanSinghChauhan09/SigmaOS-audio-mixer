@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-omarchy-audio — PipeWire/WirePlumber-style audio control.
 //!
 //! Real implementation of the Omarchy audio command surface: enumerate
