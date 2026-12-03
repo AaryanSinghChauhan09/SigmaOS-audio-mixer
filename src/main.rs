@@ -1,21 +1,21 @@
-//! SigmaOS-omarchy-audio — PipeWire-style audio CLI.
+//! SigmaOS-sigmaos-audio — PipeWire-style audio CLI.
 //!
 //! Usage:
-//!   omarchy-audio status [sink|source]
-//!   omarchy-audio get-volume [sink|source]
-//!   omarchy-audio set-volume <0-150> [sink|source]
-//!   omarchy-audio adjust <+/-N> [sink|source]
-//!   omarchy-audio mute|unmute|toggle [sink|source]
-//!   omarchy-audio default <device-id>
-//!   omarchy-audio cycle [sink|source]
+//!   sigmaos-audio status [sink|source]
+//!   sigmaos-audio get-volume [sink|source]
+//!   sigmaos-audio set-volume <0-150> [sink|source]
+//!   sigmaos-audio adjust <+/-N> [sink|source]
+//!   sigmaos-audio mute|unmute|toggle [sink|source]
+//!   sigmaos-audio default <device-id>
+//!   sigmaos-audio cycle [sink|source]
 //!
 //! Devices are seeded for demo/CI; a PipeWire backend can replace the seed.
 
-use omarchy_audio::{DeviceKind, OmarchyAudio};
+use sigmaos_audio::{DeviceKind, SigmaOSAudio};
 use std::process::exit;
 
-fn seed() -> OmarchyAudio {
-    let mut m = OmarchyAudio::new();
+fn seed() -> SigmaOSAudio {
+    let mut m = SigmaOSAudio::new();
     // Built-in analog output (default sink), USB headset, HDMI, mic.
     m.add_device("Built-in Audio Analog Stereo", DeviceKind::Sink).unwrap();
     m.add_device("USB Headset Analog Stereo", DeviceKind::Sink).unwrap();
@@ -32,17 +32,17 @@ fn kind_of(arg: Option<&String>) -> DeviceKind {
 }
 
 fn usage() -> ! {
-    eprintln!("usage: omarchy-audio <status|get-volume|set-volume|adjust|mute|unmute|toggle|default|cycle> [args]");
+    eprintln!("usage: sigmaos-audio <status|get-volume|set-volume|adjust|mute|unmute|toggle|default|cycle> [args]");
     exit(2);
 }
 
 fn main() {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.is_empty() { usage(); }
-    let state = OmarchyAudio::state_path();
+    let state = SigmaOSAudio::state_path();
     // load persisted device state; seed demo devices on first run
-    let mut audio = OmarchyAudio::load_from(&state).unwrap_or_else(|_| {
-        let mut m = OmarchyAudio::new();
+    let mut audio = SigmaOSAudio::load_from(&state).unwrap_or_else(|_| {
+        let mut m = SigmaOSAudio::new();
         m.add_device("Built-in Audio Analog Stereo", DeviceKind::Sink).unwrap();
         m.add_device("USB Headset Analog Stereo", DeviceKind::Sink).unwrap();
         m.add_device("HDMI Output", DeviceKind::Sink).unwrap();
@@ -108,8 +108,8 @@ fn main() {
 
     match result {
         Ok(()) => {
-            if let Err(e) = audio.save_to(&state) { eprintln!("omarchy-audio: warn: save: {e}"); }
+            if let Err(e) = audio.save_to(&state) { eprintln!("sigmaos-audio: warn: save: {e}"); }
         }
-        Err(e) => { eprintln!("omarchy-audio: {e}"); exit(1); }
+        Err(e) => { eprintln!("sigmaos-audio: {e}"); exit(1); }
     }
 }

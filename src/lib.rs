@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-//! SigmaOS-omarchy-audio — PipeWire/WirePlumber-style audio control.
+//! SigmaOS-sigmaos-audio — PipeWire/WirePlumber-style audio control.
 //!
-//! Real implementation of the Omarchy audio command surface: enumerate
+//! Real implementation of the SigmaOS audio command surface: enumerate
 //! sinks/sources, get/set volume (0-150%), mute/unmute/toggle, pick the
 //! default device, and cycle devices — the operations `wpctl`/`pactl`
-//! provide and Omarchy's audio scripts wrap. All state is in-memory and
+//! provide and SigmaOS's audio scripts wrap. All state is in-memory and
 //! deterministic; a host backend can drive the same calls against PipeWire.
 
 use std::collections::BTreeMap;
@@ -97,14 +97,14 @@ impl std::error::Error for AudioError {}
 
 /// The audio manager: owns sinks/sources and applies wpctl-style ops.
 #[derive(Debug, Default)]
-pub struct OmarchyAudio {
+pub struct SigmaOSAudio {
     devices: BTreeMap<u32, AudioDevice>,
     next_id: u32,
 }
 
 const MAX_VOLUME: u8 = 150;
 
-impl OmarchyAudio {
+impl SigmaOSAudio {
     pub fn new() -> Self { Self::default() }
 
     // ---- enumeration ----
@@ -269,8 +269,8 @@ impl OmarchyAudio {
 mod tests {
     use super::*;
 
-    fn mgr() -> OmarchyAudio {
-        let mut m = OmarchyAudio::new();
+    fn mgr() -> SigmaOSAudio {
+        let mut m = SigmaOSAudio::new();
         m.add_device("Built-in Speakers", DeviceKind::Sink).unwrap();
         m.add_device("USB Headset", DeviceKind::Sink).unwrap();
         m.add_device("Internal Mic", DeviceKind::Source).unwrap();
@@ -341,7 +341,7 @@ mod tests {
 
     #[test]
     fn no_device_kind_errors() {
-        let mut m = OmarchyAudio::new();
+        let mut m = SigmaOSAudio::new();
         assert!(m.default_volume(DeviceKind::Sink).is_err());
         m.add_device("Mic", DeviceKind::Source).unwrap();
         assert!(m.volume_step(DeviceKind::Sink, 1, 5).is_err());
@@ -349,7 +349,7 @@ mod tests {
 
     #[test]
     fn empty_name_rejected() {
-        let mut m = OmarchyAudio::new();
+        let mut m = SigmaOSAudio::new();
         assert_eq!(m.add_device("  ", DeviceKind::Sink), Err(AudioError::EmptyName));
     }
 }

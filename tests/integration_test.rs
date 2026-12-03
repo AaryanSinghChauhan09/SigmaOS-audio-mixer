@@ -1,8 +1,8 @@
-// Integration test for SigmaOS-omarchy-audio
+// Integration test for SigmaOS-sigmaos-audio
 // Verifies the crate builds and links as a dependency.
 #![allow(unused_imports)]
 
-use omarchy_audio as _;
+use sigmaos_audio as _;
 
 #[test]
 fn crate_links_and_runs() {

@@ -1,12 +1,12 @@
 [package]
-name = "SigmaOS-omarchy-audio"
+name = "SigmaOS-sigmaos-audio"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS omarchy-audio component"
+description = "SigmaOS sigmaos-audio component"
 
 [lib]
-name = "omarchy_audio"
+name = "sigmaos_audio"
 path = "src/lib.rs"
 
 [dependencies]
