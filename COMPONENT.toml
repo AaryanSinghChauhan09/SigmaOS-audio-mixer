@@ -1,5 +1,5 @@
 [component]
-name = "SigmaOS-audio"
+name = "SigmaOS-audio-mixer"
 tier = 2
 stability = "beta"
 language = "rust"
