@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-audio — PipeWire-style audio CLI.
 //!
 //! Usage:
