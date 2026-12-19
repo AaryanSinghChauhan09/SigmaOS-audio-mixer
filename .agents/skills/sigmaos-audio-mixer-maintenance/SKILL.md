@@ -1,6 +1,6 @@
 ---
 name: sigmaos-audio-mixer-maintenance
-description: Maintain SigmaOS-audio-mixer (system): Audio device and mixer manager
+description: "Maintain SigmaOS-audio-mixer (system): Audio device and mixer manager"
 ---
 
 # SigmaOS-audio-mixer Maintenance & Parity Skill
