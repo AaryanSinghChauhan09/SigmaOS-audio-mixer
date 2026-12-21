@@ -21,6 +21,20 @@ PipeWire/WirePlumber backend binding
 
 cargo test --offline: 8 lib + 1 integration pass; PipeWire-style manager (sinks/sources, volume 0-150, mute, default, cycle) with JSON persistence of device state + working CLI
 
+## Quick start
+
+```sh
+cargo build --release
+cargo run --release -- --help
+# or install: cargo install --path .
+```
+
+## What's next
+
+- Declared next milestone: PipeWire/WirePlumber backend binding
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## Build & Test
 
 ```sh
