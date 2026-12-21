@@ -4,7 +4,7 @@ Audio device and mixer manager
 
 ## Overview
 
-`SigmaOS-audio-mixer` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-audio-mixer` — Audio device and mixer manager. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
