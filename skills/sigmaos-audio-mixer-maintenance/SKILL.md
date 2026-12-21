@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-audio-mixer` code, tests, manifests, 
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "component" |
 | **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** cargo test --offline: 8 lib + 1 integration pass; PipeWire-style manager (sinks/sources, volume 0-150, mute, default, cycle) with JSON persistence of device state + working CLI
+- **Next Milestone:** PipeWire/WirePlumber backend binding
+- **CI Workflows:** ci.yml, component-ci.yml, test.yml
+- **Git State:** `main` @ a971e07; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
