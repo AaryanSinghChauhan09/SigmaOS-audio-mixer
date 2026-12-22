@@ -4,7 +4,7 @@ Audio device and mixer manager
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-audio-mixer`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
