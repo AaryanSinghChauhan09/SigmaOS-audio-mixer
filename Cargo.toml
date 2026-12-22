@@ -3,7 +3,7 @@ name = "SigmaOS-audio-mixer"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS audio-mixer component"
+description = "Audio device and mixer manager"
 
 [lib]
 name = "sigmaos_audio"
